@@ -135,7 +135,7 @@ export default function Tuner() {
       {tunings[instrument].strings.length > 0 && <div className="string-selector"><span>Corda alvo</span><div>{tunings[instrument].strings.map((string, index) => <button key={string + index} className={selectedString === string ? 'string-chip chosen' : 'string-chip'} onClick={() => setSelectedString(selectedString === string ? '' : string)}>{string}</button>)}</div></div>}
       <div className="tuner-gauge">
         <div className="gauge-labels"><span>♭ Abaixo</span><span>Afinado</span><span>Acima ♯</span></div>
-        <div className="gauge-track"><div className="gauge-center"/><div className="gauge-needle" style={{ transform: `translateX(calc(-50% + ${needle * 1.45}%))` }}/></div>
+        <div className="gauge-track"><div className="gauge-center"/><div className="gauge-needle" style={{ left: `calc(50% + ${needle}%)`, transform: "translateX(-50%)" }}/></div>
         <div className="gauge-scale"><span>-50</span><span>-25</span><span>0</span><span>+25</span><span>+50 cents</span></div>
       </div>
       <div className="detected-note">
